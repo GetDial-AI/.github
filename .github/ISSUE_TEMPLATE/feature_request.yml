@@ -1,0 +1,72 @@
+name: Feature request
+description: Suggest an improvement to a Dial project
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing an idea for Dial. Please search existing issues before submitting it.
+
+  - type: dropdown
+    id: project
+    attributes:
+      label: Project
+      description: Which project or product area would this improve?
+      options:
+        - Dial CLI
+        - Chat SDK adapter
+        - Playbooks
+        - Dial API or dashboard
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: Describe the user need, limitation, or workflow behind this request.
+      placeholder: I am trying to ... but ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Explain the behavior or interface you would like to see. Examples are welcome.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Describe any workarounds or alternative designs you have tried.
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add mockups, code samples, links, or other details that help explain the request. Redact API keys, tokens, personal information, and other sensitive data.
+
+  - type: dropdown
+    id: contribution
+    attributes:
+      label: Would you like to contribute this change?
+      options:
+        - "Yes"
+        - "Maybe, with guidance"
+        - "No"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checklist
+      options:
+        - label: I searched the existing issues and did not find a duplicate request.
+          required: true
+        - label: This request describes one focused feature or improvement.
+          required: true
