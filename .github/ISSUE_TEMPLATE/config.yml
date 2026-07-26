@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Dial documentation
+    url: https://docs.getdial.ai
+    about: Check the product and API documentation before opening an issue.
